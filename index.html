@@ -135,7 +135,7 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
 <div id="dHome" class="dh">
  <header class="band">
   <div class="wrap">
-   <nav class="menu"><div class="logo">PENGPEM</div><div class="links"><button data-scroll="top">Beranda</button><button data-scroll="dcat">Kategori</button><button data-scroll="dprog">Progres</button></div><button class="cta" data-m="pg">MULAI KUIS</button></nav>
+   <nav class="menu"><div class="logo"></div><div class="links"><button data-scroll="top">Beranda</button><button data-scroll="dcat">Kategori</button><button data-scroll="dprog">Progres</button></div><button class="cta" data-m="pg">MULAI KUIS</button></nav>
    <div class="hero">
     <div>
      <small>PL4111 PENGENDALIAN PEMBANGUNAN</small>
@@ -173,7 +173,7 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
    <div class="dst"><b class="sOk">0</b><span>jawaban benar</span></div>
    <div class="dst"><b class="sBest">0</b><span>rekor benar beruntun</span></div>
   </div>
-  <footer class="dfoot"><span class="logo">PENGPEM</span><span>Progres tersimpan di browser ini, tanpa login. <button class="reset" style="color:var(--red);font-weight:600;min-height:44px">Hapus progres</button></span></footer>
+  <footer class="dfoot"><span class="logo"></span><span>Progres tersimpan di browser ini, tanpa login. <button class="reset" style="color:var(--red);font-weight:600;min-height:44px">Hapus progres</button></span></footer>
  </section>
 </div>
 
@@ -364,7 +364,7 @@ const MODES=[
 const PRAISE=['Mantap, benar!','Nah gitu, benar!','Benar, lanjut terus!','Tepat sekali!'];
 const MISS=['Belum tepat, cek pembahasannya','Hampir, lihat alasannya di bawah','Nggak apa-apa, ini bekal pas UAS'];
 let DATA=[],BY={},S={ans:{},best:0,streak:0},list=[],idx=0,mode=null,hintOn=false,chip='pg',view='home';
-const KEY='pengpem-uas-v1';
+const KEY='-uas-v1';
 try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&v.ans)S=Object.assign(S,v)}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const secQs=sec=>DATA.filter(q=>q.sec===sec);
