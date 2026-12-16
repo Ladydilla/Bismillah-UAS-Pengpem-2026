@@ -2,9 +2,9 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Latihan UAS Pengendalian Pembangunan</title>
-<meta name="claude:search" content="Kuis latihan interaktif untuk UAS mata kuliah Pengendalian Pembangunan (PL4111) berisi pilihan ganda, benar salah, esai, dan kartu hafalan. Pengguna memilih jawaban, membuka hint berupa slide kuliah, lalu membaca pembahasan tiap opsi dan melihat skor. Tampilan bergaya aplikasi kuis mobile dengan warna marun dan krem, kartu membulat, navigasi bawah mengambang, dan layar selamat bergaris V, mirip Quizizz atau Kahoot.">
+<meta name="claude:search" content="Kuis latihan interaktif untuk UAS mata kuliah Pengendalian Pembangunan (PL4111) berisi pilihan ganda, benar salah, dan esai dari UAS 2025/2026 dan UAS sebelumnya. Pengguna memilih jawaban, membuka hint berupa slide kuliah, lalu membaca pembahasan tiap opsi dan melihat skor. Tampilan bergaya aplikasi kuis mobile dengan warna marun dan krem, kartu membulat, navigasi bawah mengambang, dan layar selamat bergaris V, mirip Quizizz atau Kahoot.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Oxanium:wght@500;600&display=swap" rel="stylesheet">
@@ -30,34 +30,40 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
 <body>
 
 <style>
-.mh{max-width:430px;margin:0 auto;padding:30px 30px 150px;background:var(--cream);min-height:100vh;display:flex;flex-direction:column;gap:30px}
+.mh{max-width:480px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 20px calc(120px + env(safe-area-inset-bottom));background:var(--cream);min-height:100vh;display:flex;flex-direction:column;gap:26px}
 .hdr{display:flex;align-items:center;justify-content:space-between}
 .who{display:flex;align-items:center;gap:10px}
 .av{position:relative;width:50px;height:50px}
 .av img{position:absolute;top:-4px;left:-4px;width:66px;height:66px;max-width:none}
 .who small{display:block;font:500 12px/1.2 Poppins,sans-serif;color:var(--mid)}
 .who b{display:block;font:700 16px/1.4 Poppins,sans-serif;color:var(--ink2)}
-.feat{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--red);border-radius:30px;padding:15px}
-.feat h2{font:600 20px/1.3 Poppins,sans-serif;color:var(--cream);margin-bottom:10px}
-.feat .ph{width:150px;height:156px;border-radius:20px;object-fit:cover;object-position:left top;background:var(--lg);flex:none}
-.sh{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}
-.sh h3{font:700 20px Poppins,sans-serif;color:#000}
+.feat{background:var(--red);border-radius:30px;padding:22px 22px 24px;color:var(--cream)}
+.feat small{display:block;font:500 12px Poppins,sans-serif;color:#f0cfc4;margin-bottom:6px}
+.feat h2{font:600 21px/1.3 Poppins,sans-serif;margin-bottom:6px}
+.feat p{font:500 13px/1.5 Poppins,sans-serif;color:#f3dcd5;margin-bottom:16px}
+.feat .acts{display:flex;gap:10px;flex-wrap:wrap}
+.feat .b2,.feat .b3{font-size:14px;padding:11px 18px}
+.feat .b3{background:#ffffff1f;color:var(--cream);box-shadow:none}
+.sh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.sh h3{font:700 18px Poppins,sans-serif;color:#000}
 .sh button{font:500 14px Poppins,sans-serif;color:var(--red);min-height:44px}
-.chips{display:flex;gap:15px;overflow-x:auto;margin:0 -30px;padding:0 30px 10px;scrollbar-width:none}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:0 0 6px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-.chips>button{flex:none}
-.pop{display:flex;gap:30px;overflow-x:auto;margin:0 -30px;padding:0 30px 6px;scroll-snap-type:x mandatory;scroll-padding-inline:30px;scrollbar-width:none}
+.chips>button{flex:none;font-size:14px;padding:11px 18px}
+.pop{display:flex;gap:14px;overflow-x:auto;padding:0 0 6px;scroll-snap-type:x mandatory;scrollbar-width:none}
 .pop::-webkit-scrollbar{display:none}
-.pc{flex:0 0 170px;scroll-snap-align:start;text-align:left;display:flex;flex-direction:column;gap:10px}
-.pc img{width:170px;height:121px;border-radius:15px;object-fit:cover;object-position:left top;background:var(--lg);display:block}
-.pc span{font:600 11px/1.35 Poppins,sans-serif;color:var(--ink2)}
+.pc{flex:0 0 152px;scroll-snap-align:start;text-align:left;display:flex;flex-direction:column;gap:10px}
+.pc img{width:152px;height:108px;border-radius:15px;object-fit:cover;object-position:left top;background:var(--lg);display:block}
+.pc span{font:600 12px/1.4 Poppins,sans-serif;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pc em{font-style:normal;color:var(--red)}
 .rec{display:flex;flex-direction:column;gap:15px}
-.rc{display:flex;align-items:center;gap:15px;background:var(--cream);border-radius:30px;padding:15px;filter:drop-shadow(4px 4px 4px #0000000a);border:1px solid #efe5d6}
+.rc{display:flex;align-items:center;gap:12px;background:var(--cream);border-radius:24px;padding:12px 12px 12px 18px;filter:drop-shadow(4px 4px 4px #0000000a);border:1px solid #efe5d6}
 .rc p{flex:1;font:600 14px/1.35 Poppins,sans-serif;color:var(--ink2)}
 .rc small{display:block;font:500 12px Poppins,sans-serif;color:var(--mid);margin-top:2px}
-.nb{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);width:min(370px,calc(100% - 40px));background:var(--cream);border:2px solid #efe5d6;border-radius:100px;padding:20px 45px;display:flex;justify-content:space-between;align-items:center;filter:drop-shadow(0 0 12.5px #0000000d);z-index:20}
+.rc .b1{font-size:14px;padding:10px 16px}
+.nb{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(340px,calc(100% - 32px));background:var(--cream);border:2px solid #efe5d6;border-radius:100px;padding:8px 26px;display:flex;justify-content:space-between;align-items:center;filter:drop-shadow(0 4px 14px #0000001a);z-index:20}
 .nb button{width:44px;height:44px;display:grid;place-items:center}
-.nb img{width:40px;height:40px}
+.nb img{width:36px;height:36px}
 .tiny{font:500 12px Poppins,sans-serif;color:var(--mid);text-align:center}
 .tiny button{color:var(--red);font-weight:600;min-height:44px}
 </style>
@@ -68,11 +74,13 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
    <button class="rb" data-nav="prog" aria-label="Lihat progres"><img src="ui/menu.svg" alt=""></button>
   </div>
   <div class="feat">
-   <div><h2>UAS Pengendalian Pembangunan</h2><button class="b2" data-m="pg">Main Sekarang</button></div>
-   <img class="ph" src="img/A15_1.jpg" alt="Slide pertimbangan memilih TPZ">
+   <small>PL4111 Pengendalian Pembangunan</small>
+   <h2>Soal UAS 2025/2026 sudah ada</h2>
+   <p>25 pilihan ganda, 10 benar salah, dan 5 esai lengkap dengan pembahasan dan hint slide.</p>
+   <div class="acts"><button class="b2" data-m="pg25">Main Sekarang</button><button class="b3" id="goMix2">Acak 10 soal</button></div>
   </div>
   <section>
-   <div class="sh"><h3>Kategori</h3><button data-nav="cat">Lihat semua</button></div>
+   <div class="sh"><h3>Paket Soal</h3><button data-nav="cat">Lihat semua</button></div>
    <div class="chips" id="chips"></div>
   </section>
   <section>
@@ -96,7 +104,7 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
 .links button{font:600 18px/1.5 Poppins,sans-serif;color:var(--cream);min-height:44px}
 .links button:first-child{font-weight:700}
 .cta{background:var(--cream);border:2px solid var(--sg);border-radius:8px;padding:14px 24px;font:700 18px Poppins,sans-serif;color:var(--red)}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:60px;align-items:center;padding:30px 0 10px;position:relative;z-index:1}
+.hero{padding:30px 0 10px;position:relative;z-index:1;max-width:900px}
 .hero small{font:700 16px Poppins,sans-serif;color:#f0cfc4}
 .hero h1{font:700 clamp(40px,4.4vw,60px)/1.15 Poppins,sans-serif;margin:10px 0 16px}
 .hero p{font:500 17px/1.6 Poppins,sans-serif;color:#f3dcd5;max-width:34em;margin-bottom:28px}
@@ -130,28 +138,20 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
 .dfoot{border-top:1px solid #e7dccb;padding:26px 0 40px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--mid);font-size:14px;margin-top:40px}
 .dfoot .logo{color:var(--red);font-size:26px}
 @media(min-width:960px){.mview{display:none!important}.dh{display:block}.nb{display:none!important}}
-@media(max-width:1100px){.hero{grid-template-columns:1fr}.phone{display:none}.adv{grid-template-columns:1fr}}
+@media(max-width:1100px){.adv{grid-template-columns:1fr}}
+.dgroup{margin-bottom:30px}
+.dgroup h4{font:600 18px Poppins,sans-serif;color:var(--red);margin:0 0 14px}
 </style>
 <div id="dHome" class="dh">
  <header class="band">
   <div class="wrap">
-   <nav class="menu"><div class="logo"></div><div class="links"><button data-scroll="top">Beranda</button><button data-scroll="dcat">Kategori</button><button data-scroll="dprog">Progres</button></div><button class="cta" data-m="pg">MULAI KUIS</button></nav>
+   <nav class="menu"><div class="logo"></div><div class="links"><button data-scroll="top">Beranda</button><button data-scroll="dcat">Kategori</button><button data-scroll="dprog">Progres</button></div><button class="cta" data-m="pg25">MULAI KUIS</button></nav>
    <div class="hero">
     <div>
      <small>PL4111 PENGENDALIAN PEMBANGUNAN</small>
      <h1>Latihan UAS Paling Seru Buat Sareadaya Bhumiantara</h1>
      <p>Pembahasan soal disandarkan dari PPT Materi , tapi mohon maaf kalau masih ada yang keliru (sambil dibaca" aja materinya karena kadang perspektif kita bisa berbeda dalam menjawab soal ya teman-teman) </p>
-     <div class="hacts"><button class="hb1" data-m="pg">Mulai pilihan ganda</button><button class="hb2" id="goMix">Kuis acak 10 soal</button></div>
-    </div>
-    <div class="phone" aria-hidden="true">
-     <div class="t"><b>Soal A1</b><span class="rb"><img src="ui/close.svg" alt=""></span></div>
-     <img src="ui/segs.svg" alt="" style="width:200px;height:3px;display:block">
-     <div class="q">Karakteristik aturan seperti apa yang perlu dikembangkan dalam PZ untuk kawasan rawan gempa Sesar Cimandiri?</div>
-     <h4>Pilih jawaban yang benar</h4>
-     <div class="mini on"><i>A</i>Memecahkan persoalan saat ini dan masa depan</div>
-     <div class="mini"><i>B</i>Selalu mengikuti perkembangan kawasan terbangun</div>
-     <div class="mini"><i>C</i>Normatif berdasarkan karakter zona</div>
-     <div class="mini"><i>D</i>Hanya mengakomodasi kondisi saat ini</div>
+     <div class="hacts"><button class="hb1" data-m="pg25">Mulai UAS 2025/2026</button><button class="hb2" id="goMix">Kuis acak 10 soal</button></div>
     </div>
    </div>
   </div>
@@ -160,16 +160,16 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
   <small>CARA BELAJAR</small>
   <h2>Belajar Seru, UAS Lebih Siap</h2>
   <div class="adv">
-   <div class="ad r"><img src="ui/why-puzzle.svg" alt=""><h3>Jawab Soal Asli</h3><p>82 soal pilihan ganda, benar salah, esai, dan kartu hafalan langsung dari pembahasan UAS.</p></div>
+   <div class="ad r"><img src="ui/why-puzzle.svg" alt=""><h3>Jawab Soal Asli</h3><p>Soal pilihan ganda, benar salah, dan esai dari UAS 2025/2026 dan UAS sebelumnya.</p></div>
    <div class="ad y"><img src="ui/why-brain.svg" alt=""><h3>Hint dari Slide Kuliah</h3><p>Buntu? Buka hint untuk melihat slide PPT yang membahas materi soal tersebut.</p></div>
    <div class="ad g"><img src="ui/why-chart.svg" alt=""><h3>Pantau Progresmu</h3><p>Skor, rekor beruntun, dan soal yang masih salah tersimpan otomatis .</p></div>
   </div>
  </section>
  <section class="wrap dcats" id="dcat">
   <div class="sh"><h3>Kategori Latihan</h3></div>
-  <div class="cgrid" id="dcats"></div>
+  <div id="dcats"></div>
   <div class="dstats" id="dprog">
-   <div class="dst"><b class="sDone">0</b><span>soal dikerjakan dari <span class="sTot">82</span></span></div>
+   <div class="dst"><b class="sDone">0</b><span>soal dikerjakan dari <span class="sTot">0</span></span></div>
    <div class="dst"><b class="sOk">0</b><span>jawaban benar</span></div>
    <div class="dst"><b class="sBest">0</b><span>rekor benar beruntun</span></div>
   </div>
@@ -178,13 +178,15 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
 </div>
 
 <style>
-.cv{max-width:430px;margin:0 auto;padding:30px 30px 150px;background:var(--cream);min-height:100vh;display:flex;flex-direction:column;gap:30px}
+.cv{max-width:480px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 20px calc(120px + env(safe-area-inset-bottom));background:var(--cream);min-height:100vh;display:flex;flex-direction:column;gap:30px}
 .ch{display:flex;justify-content:space-between;align-items:center}
 .ch h2{font:700 20px Poppins,sans-serif;color:#000}
-.ci{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--cream);border-radius:30px;padding:15px 24px;filter:drop-shadow(4px 4px 4px #0000000a);border:1px solid #efe5d6}
+.ci{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--cream);border-radius:24px;padding:12px 14px 12px 16px;filter:drop-shadow(4px 4px 4px #0000000a);border:1px solid #efe5d6}
 .ci .l{display:flex;align-items:center;gap:15px}
-.ci img{width:60px;height:60px;flex:none}
-.ci h3{font:700 18px/1.25 Poppins,sans-serif;color:#000}
+.ci img{width:52px;height:52px;flex:none}
+.ci h3{font:700 16px/1.25 Poppins,sans-serif;color:#000}
+.ci .b1{font-size:14px;padding:10px 16px}
+.grp{font:600 15px Poppins,sans-serif;color:var(--red);margin:6px 0 -14px}
 .ci small{display:block;font:500 12px Poppins,sans-serif;color:var(--mid);margin-top:2px}
 .pstat{background:var(--red);border-radius:30px;padding:20px;color:var(--cream);display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
 .pstat b{display:block;font:700 26px Poppins,sans-serif}
@@ -215,25 +217,26 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
 
 <style>
 .quiz{min-height:100vh;background:var(--red)}
-.qhd{max-width:430px;margin:0 auto;padding:24px 30px 0;display:flex;justify-content:space-between;align-items:center;color:var(--cream)}
+.qhd{max-width:480px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 20px 0;display:flex;justify-content:space-between;align-items:center;color:var(--cream)}
 .qhd b{display:block;font:700 18px/1.2 Poppins,sans-serif;text-shadow:0 4px 4px #00000040;margin-bottom:6px}
 .segs{display:flex;gap:7px;width:min(278px,62vw)}
 .segs i{flex:1;height:3px;border-radius:3px;background:#ffffff40}
 .segs i.d{background:var(--cream)}.segs i.c{background:#f29f05}
-.qtop{max-width:430px;margin:0 auto;padding:22px 30px 90px;color:var(--cream)}
+.qtop{max-width:480px;margin:0 auto;padding:18px 20px 76px;color:var(--cream)}
 .qmeta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
 .qmeta b{background:var(--cream);color:var(--red);border-radius:100px;padding:4px 14px;font:700 14px Poppins,sans-serif}
 .qmeta span{font:500 12px Poppins,sans-serif;color:#f0cfc4}
-.qtext{font:600 17px/1.55 Poppins,sans-serif}
+.qtext{font:600 16px/1.6 Poppins,sans-serif}
 .qtext p+p{margin-top:.5em}
 .qtop .b2{margin-top:18px}
-.sheet{max-width:430px;margin:-60px auto 0;background:var(--cream);border-radius:60px 60px 0 0;padding:30px;min-height:60vh;display:flex;flex-direction:column;gap:30px}
-.sheet>h3{font:600 20px Poppins,sans-serif;color:#000;text-align:center}
+.sheet{max-width:480px;margin:-48px auto 0;background:var(--cream);border-radius:40px 40px 0 0;padding:26px 18px calc(30px + env(safe-area-inset-bottom));min-height:60vh;display:flex;flex-direction:column;gap:22px}
+.sheet>h3{font:600 18px Poppins,sans-serif;color:#000;text-align:center}
 .opts{display:flex;flex-direction:column;gap:15px}
 .op{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;background:var(--lg);border:1px solid transparent;border-radius:30px;padding:10px;text-align:left;transition:transform .12s}
-.op .l{display:flex;align-items:center;gap:15px}
-.op i{width:43px;height:43px;border-radius:100px;background:var(--cream);color:var(--red);font:700 18px/43px Poppins,sans-serif;text-align:center;font-style:normal;flex:none;filter:drop-shadow(4px 4px 4px #0000000a)}
-.op span{font:600 15px/1.4 Poppins,sans-serif;color:#000}
+.op .l{display:flex;align-items:center;gap:12px}
+.op i{width:38px;height:38px;border-radius:100px;background:var(--cream);color:var(--red);font:700 16px/38px Poppins,sans-serif;text-align:center;font-style:normal;flex:none;filter:drop-shadow(4px 4px 4px #0000000a)}
+.op span{font:600 14px/1.45 Poppins,sans-serif;color:#000}
+.opts{gap:12px}
 .op:not(:disabled):hover{border-color:var(--red)}
 .op:not(:disabled):active{transform:scale(.99)}
 .op.ok{background:var(--cream);border-color:var(--ok)}.op.ok i{background:var(--ok);color:var(--cream)}
@@ -356,50 +359,57 @@ textarea{width:100%;min-height:150px;font:500 15px/1.55 Poppins,sans-serif;paddi
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const paras=s=>String(s||'').split('\n').filter(x=>x.trim()).map(x=>`<p>${esc(x)}</p>`).join('');
+const SETS=[{s:'2526',name:'UAS 2025/2026',short:'2025/2026'},{s:'lama',name:'UAS Sebelumnya',short:'Sebelumnya'}];
 const MODES=[
- {k:'pg',sec:'A',name:'Pilihan Ganda',icon:'cat-games',desc:'kunci dan pembahasan tiap opsi'},
- {k:'bs',sec:'B',name:'Benar Salah',icon:'cat-tv',desc:'plus contoh jawaban kotak isian'},
- {k:'esai',sec:'C',name:'Esai',icon:'cat-math',desc:'contoh esai dan poin kunci'},
- {k:'hafalan',sec:'D',name:'Kartu Hafalan',icon:'cat-music',desc:'tebak dulu, lalu buka jawaban'}];
+ {k:'pg25',set:'2526',sec:'A',name:'Pilihan Ganda',icon:'cat-games',desc:'kunci dan pembahasan tiap opsi'},
+ {k:'bs25',set:'2526',sec:'B',name:'Benar Salah',icon:'cat-tv',desc:'plus contoh jawaban kotak isian'},
+ {k:'esai25',set:'2526',sec:'C',name:'Esai',icon:'cat-math',desc:'contoh esai dan poin kunci'},
+ {k:'pg',set:'lama',sec:'A',name:'Pilihan Ganda',icon:'cat-games',desc:'kunci dan pembahasan tiap opsi'},
+ {k:'bs',set:'lama',sec:'B',name:'Benar Salah',icon:'cat-tv',desc:'plus contoh jawaban kotak isian'},
+ {k:'esai',set:'lama',sec:'C',name:'Esai',icon:'cat-math',desc:'contoh esai dan poin kunci'}];
+const setName=s=>(SETS.find(x=>x.s===s)||{}).name||'';
+const lab=q=>q.label||q.id;
 const PRAISE=['Mantap, benar!','Nah gitu, benar!','Benar, lanjut terus!','Tepat sekali!'];
 const MISS=['Belum tepat, cek pembahasannya','Hampir, lihat alasannya di bawah','Nggak apa-apa, ini bekal pas UAS'];
-let DATA=[],BY={},S={ans:{},best:0,streak:0},list=[],idx=0,mode=null,hintOn=false,chip='pg',view='home';
+let DATA=[],BY={},S={ans:{},best:0,streak:0},list=[],idx=0,mode=null,hintOn=false,chip='2526',view='home';
 const KEY='-uas-v1';
 try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&v.ans)S=Object.assign(S,v)}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const secQs=sec=>DATA.filter(q=>q.sec===sec);
+const secQs=m=>DATA.filter(q=>q.sec===m.sec&&q.set===m.set);
 const short=s=>{s=String(s||'').replace(/\s+/g,' ').trim();return s.length>78?s.slice(0,76).replace(/\s\S*$/,'')+'...':s};
 
-function catItem(m){const qs=secQs(m.sec),d=qs.filter(q=>S.ans[q.id]).length;return `<div class="ci"><div class="l"><img src="ui/${m.icon}.svg" alt=""><div><h3>${m.name}</h3><small>${d}/${qs.length} soal, ${m.desc}</small></div></div><button class="b1" data-m="${m.k}">${d&&d<qs.length?'Lanjut':'Main'}</button></div>`}
-function recItems(){return MODES.map(m=>{const qs=secQs(m.sec),d=qs.filter(q=>S.ans[q.id]).length,ok=qs.filter(q=>S.ans[q.id]?.ok).length;return `<div class="rc"><p>${m.name}<small>${d} dari ${qs.length} dikerjakan${d?`, ${ok} benar`:''}</small></p><button class="b1" data-m="${m.k}">${d?'Main Lagi':'Mulai'}</button></div>`}).join('')}
+function catItem(m){const qs=secQs(m),d=qs.filter(q=>S.ans[q.id]).length;return `<div class="ci"><div class="l"><img src="ui/${m.icon}.svg" alt=""><div><h3>${m.name}</h3><small>${d}/${qs.length} soal, ${m.desc}</small></div></div><button class="b1" data-m="${m.k}">${d&&d<qs.length?'Lanjut':'Main'}</button></div>`}
+function recItems(all){return MODES.filter(m=>all||m.set==='2526'||secQs(m).some(q=>S.ans[q.id])).map(m=>{const qs=secQs(m),d=qs.filter(q=>S.ans[q.id]).length,ok=qs.filter(q=>S.ans[q.id]?.ok).length;return `<div class="rc"><p>${m.name} ${(SETS.find(x=>x.s===m.set)||{}).short}<small>${d} dari ${qs.length} dikerjakan${d?`, ${ok} benar`:''}</small></p><button class="b1" data-m="${m.k}">${d?'Main Lagi':'Mulai'}</button></div>`}).join('')}
 function stats(){
- const v=Object.values(S.ans);
+ const v=Object.entries(S.ans).filter(([id])=>BY[id]).map(([,a])=>a);
  $$('.sDone').forEach(e=>e.textContent=v.length);$$('.sOk').forEach(e=>e.textContent=v.filter(a=>a.ok).length);$$('.sBest').forEach(e=>e.textContent=S.best||0);$$('.sTot').forEach(e=>e.textContent=DATA.length);
- $('#chips').innerHTML=MODES.map(m=>`<button class="${m.k===chip?'b1':'b3'}" data-chip="${m.k}">${m.name}</button>`).join('');
- const m=MODES.find(x=>x.k===chip),qs=secQs(m.sec).slice(0,12);
- $('#pop').innerHTML=qs.map(q=>{const im=q.imgs[0];return `<button class="pc" data-open="${esc(q.id)}"><img src="${esc(im?im.src:'img/A1_1.jpg')}" alt="" loading="lazy"><span>${esc(q.id)}. ${esc(short(q.q))}</span></button>`}).join('');
- $('#rec').innerHTML=recItems();$('#rec2').innerHTML=recItems();
- $('#mcats').innerHTML=MODES.map(catItem).join('');$('#dcats').innerHTML=MODES.map(catItem).join('');
+ $('#chips').innerHTML=SETS.map(x=>`<button class="${x.s===chip?'b1':'b3'}" data-chip="${x.s}">${x.name}</button>`).join('');
+ const qs=DATA.filter(q=>q.set===chip&&q.sec!=='B').slice(0,14);
+ $('#pop').innerHTML=qs.map(q=>{const im=q.imgs[0];return `<button class="pc" data-open="${esc(q.id)}"><img src="${esc(im?im.src:'ui/why-puzzle.svg')}" alt="" loading="lazy"><span><em>${esc(lab(q))}</em> ${esc(short(q.q))}</span></button>`}).join('');
+ $('#rec').innerHTML=recItems(false);$('#rec2').innerHTML=recItems(true);
+ const grouped=SETS.map(x=>`<p class="grp">${x.name}</p>`+MODES.filter(m=>m.set===x.s).map(catItem).join('')).join('');
+ $('#mcats').innerHTML=grouped;
+ $('#dcats').innerHTML=SETS.map(x=>`<div class="dgroup"><h4>${x.name}</h4><div class="cgrid">${MODES.filter(m=>m.set===x.s).map(catItem).join('')}</div></div>`).join('');
 }
 function navIcons(){const map={home:'home',cat:'cat',prog:'user'};$$('#nb img').forEach(i=>{const k=i.dataset.ic;i.src=`ui/nav-${k}-${map[view]===k?'on':'off'}.svg`})}
 function show(v){view=v;$('#mHome').hidden=v!=='home';$('#mCat').hidden=v!=='cat';$('#mProg').hidden=v!=='prog';$('#quiz').hidden=true;$('#win').hidden=true;$('#dHome').hidden=false;$('#nb').hidden=false;navIcons();stats();scrollTo(0,0)}
 
 function start(k,custom,at){
  mode=k;hintOn=false;
- if(custom)list=custom;else{const m=MODES.find(x=>x.k===k);list=secQs(m.sec).map(q=>q.id)}
+ if(custom)list=custom;else{const m=MODES.find(x=>x.k===k);list=secQs(m).map(q=>q.id)}
  const f=list.findIndex(id=>!S.ans[id]);idx=at!=null?at:custom?0:(f<0?0:f);
  $$('.mview').forEach(e=>e.hidden=true);$('#dHome').hidden=true;$('#nb').hidden=true;$('#win').hidden=true;$('#quiz').hidden=false;
  if(MODES.some(m=>m.k===k)&&location.hash!=='#'+k)history.replaceState(null,'','#'+k);
  render();scrollTo(0,0);
 }
 function home(){history.replaceState(null,'',location.pathname+location.search);show('home')}
-const modeName=()=>mode==='acak'?'Kuis Acak':mode==='salah'?'Ulangi yang Salah':MODES.find(x=>x.k===mode).name;
+const modeName=()=>{if(mode==='acak')return 'Kuis Acak';if(mode==='salah')return 'Ulangi yang Salah';const m=MODES.find(x=>x.k===mode);return m.name+' '+setName(m.set)};
 
 function slidesHTML(q){
  if(!q.imgs.length)return '<p>Soal ini tidak punya slide pendukung.</p>';
  return `<div class="slides">${q.imgs.map((im,i)=>`<button class="sl" data-i="${i}" aria-label="Perbesar slide"><img src="${esc(im.src)}" width="${im.w}" height="${im.h}" loading="lazy" alt="${esc(im.cap)}"><span>${esc(im.cap)}</span></button>`).join('')}</div>`;
 }
-function dotsHTML(){return list.map((id,i)=>{const x=S.ans[id];return `<button class="dot ${x?(x.ok===false?'no':x.ok?'ok':''):''} ${i===idx?'cur':''}" data-go="${i}">${esc(id)}</button>`}).join('')}
+function dotsHTML(){return list.map((id,i)=>{const x=S.ans[id];return `<button class="dot ${x?(x.ok===false?'no':x.ok?'ok':''):''} ${i===idx?'cur':''}" data-go="${i}">${esc(lab(BY[id]))}</button>`}).join('')}
 function render(){
  const q=BY[list[idx]],a=S.ans[q.id];
  const done=list.filter(id=>S.ans[id]).length,okc=list.filter(id=>S.ans[id]?.ok).length,pct=done/list.length*100;
@@ -407,7 +417,7 @@ function render(){
  const n=Math.min(list.length,5),s0=Math.max(0,Math.min(idx-2,list.length-n));
  $('#segs').innerHTML=Array.from({length:n},(_,j)=>`<i class="${s0+j===idx?'c':S.ans[list[s0+j]]?'d':''}"></i>`).join('');
  $('#side').innerHTML=`<div class="ring" style="--p:${pct}%"><div><span><b>${done}/${list.length}</b><small>sudah dijawab</small></span></div></div><div class="score">BENAR : ${okc}</div><div style="font:600 15px Poppins,sans-serif;color:var(--h)">${esc(modeName())}</div><div class="dots">${dotsHTML()}</div><button class="b1" id="back2">Kembali ke Beranda</button>`;
- $('#qTop').innerHTML=`<div class="qmeta"><b>${esc(q.id)}</b><span>${esc(q.topic||modeName())}</span>${S.streak>1?`<span>Beruntun ${S.streak} benar</span>`:''}</div><div class="qtext">${paras(q.q)}</div>${!a&&q.sec!=='D'?`<button class="b2" id="hint">${hintOn?'Tutup Hint':'Lihat Hint Slide'}</button>`:''}`;
+ $('#qTop').innerHTML=`<div class="qmeta"><b>${esc(lab(q))}</b><span>${esc(setName(q.set))}</span>${S.streak>1?`<span>Beruntun ${S.streak} benar</span>`:''}</div><div class="qtext">${paras(q.q)}</div>${!a&&q.sec!=='D'?`<button class="b2" id="hint">${hintOn?'Tutup Hint':'Lihat Hint Slide'}</button>`:''}`;
  let h='';
  if(q.sec==='A'){
   h+=`<h3>Pilih jawaban yang benar</h3><div class="opts">${Object.entries(q.opts).map(([l,t])=>{let c='',r='radio';if(a){if(l===q.key){c='ok';r='check'}else if(l===a.pick){c='no';r='close'}}return `<button class="op ${c}" data-pick="${l}" ${a?'disabled':''}><span class="l"><i>${l}</i><span>${esc(t)}</span></span><span class="rb"><img src="ui/${r}.svg" alt=""></span></button>`}).join('')}</div>`;
@@ -470,7 +480,7 @@ document.addEventListener('click',e=>{
  const t=e.target.closest('button');if(!t)return;
  if(t.dataset.m)return start(t.dataset.m);
  if(t.dataset.chip){chip=t.dataset.chip;stats();return}
- if(t.dataset.open){const q=BY[t.dataset.open],m=MODES.find(x=>x.sec===q.sec);return start(m.k,null,secQs(q.sec).map(x=>x.id).indexOf(q.id))}
+ if(t.dataset.open){const q=BY[t.dataset.open],m=MODES.find(x=>x.sec===q.sec&&x.set===q.set);return start(m.k,null,secQs(m).map(x=>x.id).indexOf(q.id))}
  if(t.dataset.nav)return t.dataset.nav==='home'?home():show(t.dataset.nav);
  if(t.dataset.scroll){const el=t.dataset.scroll==='top'?null:document.getElementById(t.dataset.scroll);el?el.scrollIntoView({behavior:'smooth'}):scrollTo({top:0,behavior:'smooth'});return}
  if(t.dataset.pick)return answer(t.dataset.pick);
@@ -487,8 +497,8 @@ document.addEventListener('click',e=>{
   case 'close':case 'back2':case 'toHome':home();break;
   case 'redo':retry(list.filter(id=>S.ans[id]?.ok===false));break;
   case 'again':start(mode,list);break;
-  case 'seeMode':start(chip);break;
-  case 'goMix':{const pool=DATA.filter(q=>q.sec==='A'||q.sec==='B').map(q=>q.id).sort(()=>Math.random()-.5).slice(0,10);pool.forEach(id=>delete S.ans[id]);start('acak',pool);break}
+  case 'seeMode':start(chip==='2526'?'pg25':'pg');break;
+  case 'goMix':case 'goMix2':{const pool=DATA.filter(q=>(q.sec==='A'||q.sec==='B')&&q.set==='2526').map(q=>q.id).sort(()=>Math.random()-.5).slice(0,10);pool.forEach(id=>delete S.ans[id]);start('acak',pool);break}
   case 'lbClose':$('#lb').hidden=true;break;case 'lbPrev':lb(lbI-1);break;case 'lbNext':lb(lbI+1);break;
  }
 });
