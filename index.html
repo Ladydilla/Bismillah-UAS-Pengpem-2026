@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Latihan UAS Pengendalian Pembangunan</title>
-<meta name="claude:search" content="Kuis latihan interaktif untuk UAS mata kuliah Pengendalian Pembangunan (PL4111) berisi pilihan ganda, benar salah, dan esai dari UAS 2025/2026 dan UAS sebelumnya. Pengguna memilih jawaban, membuka hint berupa slide kuliah, lalu membaca pembahasan tiap opsi dan melihat skor. Tampilan bergaya aplikasi kuis mobile dengan warna marun dan krem, kartu membulat, navigasi bawah mengambang, dan layar selamat bergaris V, mirip Quizizz atau Kahoot.">
+<meta name="claude:search" content="Kuis latihan interaktif untuk UAS mata kuliah Pengendalian Pembangunan (PL4111) berisi pilihan ganda, benar salah, dan esai dari UAS 2025/2026 dan UAS 2022. Pengguna memilih jawaban, membuka hint berupa slide kuliah, lalu membaca pembahasan tiap opsi dan melihat skor. Tampilan bergaya aplikasi kuis mobile dengan warna marun dan krem, kartu membulat, navigasi bawah mengambang, dan layar selamat bergaris V, mirip Quizizz atau Kahoot.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Oxanium:wght@500;600&display=swap" rel="stylesheet">
@@ -160,7 +160,7 @@ button:focus-visible,textarea:focus-visible{outline:3px solid #f29f05;outline-of
   <small>CARA BELAJAR</small>
   <h2>Belajar Seru, UAS Lebih Siap</h2>
   <div class="adv">
-   <div class="ad r"><img src="ui/why-puzzle.svg" alt=""><h3>Jawab Soal Asli</h3><p>Soal pilihan ganda, benar salah, dan esai dari UAS 2025/2026 dan UAS sebelumnya.</p></div>
+   <div class="ad r"><img src="ui/why-puzzle.svg" alt=""><h3>Jawab Soal Asli</h3><p>Soal pilihan ganda, benar salah, dan esai dari UAS 2025/2026 dan UAS 2022.</p></div>
    <div class="ad y"><img src="ui/why-brain.svg" alt=""><h3>Hint dari Slide Kuliah</h3><p>Buntu? Buka hint untuk melihat slide PPT yang membahas materi soal tersebut.</p></div>
    <div class="ad g"><img src="ui/why-chart.svg" alt=""><h3>Pantau Progresmu</h3><p>Skor, rekor beruntun, dan soal yang masih salah tersimpan otomatis .</p></div>
   </div>
@@ -359,7 +359,7 @@ textarea{width:100%;min-height:150px;font:500 15px/1.55 Poppins,sans-serif;paddi
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const paras=s=>String(s||'').split('\n').filter(x=>x.trim()).map(x=>`<p>${esc(x)}</p>`).join('');
-const SETS=[{s:'2526',name:'UAS 2025/2026',short:'2025/2026'},{s:'lama',name:'UAS Sebelumnya',short:'Sebelumnya'}];
+const SETS=[{s:'2526',name:'UAS 2025/2026',short:'2025/2026'},{s:'lama',name:'UAS 2022',short:'Sebelumnya'}];
 const MODES=[
  {k:'pg25',set:'2526',sec:'A',name:'Pilihan Ganda',icon:'cat-games',desc:'kunci dan pembahasan tiap opsi'},
  {k:'bs25',set:'2526',sec:'B',name:'Benar Salah',icon:'cat-tv',desc:'plus contoh jawaban kotak isian'},
